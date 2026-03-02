@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>การจัดการความรู้ (KM)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a class="nav-brand" href="index.html">🏠 หน้าแรก</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a class="nav-link" href="page1.html">การจัดการความรู้ (KM)</a>
+            <a class="nav-link" href="page2.html">ระบบ ICT</a>
+        </div>
+    </nav>
+    <h1>การจัดการความรู้ (KM) </h1>
+</header>
+
+<main class="page-content">
+    <h2>เนื้อหา — หน้า 1 การจัดการความรู้ (KM)</h2>
+    <p>รูปแบบก้างปลา </p>
+    <div class="centered-media">
+        <img src="images/km.png" alt="ตัวอย่างภาพ" class="centered-media__img">
+        <p class="centered-media__caption">แผนภาพ ก้างปลา</p>
+    </div>
+    <!-- KM content inserted from user image/text -->
+    <section class="km-section">
+        <h2>การจัดการความรู้ (KM)</h2>
+        <p><strong>กรณีปัญหา :</strong> การบริการไม่ทั่วถึง</p>
+        <hr class="divider">
+        <ol class="km-steps">
+            <li>
+                <h3> Define (กำหนดความรู้ที่ต้องการ)</h3>
+                <p>กำหนดปัญหาหลักคือการบริการลูกค้าที่ไม่ทั่วถึงและไม่เป็นมาตรฐานในแต่ละแผนก จึงต้องกำหนดความรู้ที่จำเป็น ได้แก่ ความรู้ด้านมาตรฐานการบริการ ทักษะการสื่อสารกับลูกค้า และแนวทางการแก้ไขปัญหาเฉพาะหน้า เพื่อให้พนักงานทุกคนมีแนวทางการปฏิบัติงานที่ชัดเจนและเหมือนกัน</p>
+            </li>
+            <li>
+                <h3> Create (สร้างความรู้)</h3>
+                <p>สร้างความรู้จากการรวบรวมประสบการณ์ของพนักงานที่ให้บริการดี ข้อร้องเรียนและข้อเสนอแนะจากลูกค้า รวมถึงการประชุมแลกเปลี่ยนความคิดเห็น เพื่อพัฒนาแนวปฏิบัติที่ดี (Best Practice) ด้านการให้บริการ และจัดทำเป็นองค์ความรู้ใหม่ขององค์กร</p>
+            </li>
+            <li>
+                <h3> Capture (จัดเก็บความรู้)</h3>
+                <p>นำความรู้ที่สร้างขึ้นมาจัดเก็บอย่างเป็นระบบ เช่น คู่มือการให้บริการ มาตรฐานการปฏิบัติงาน (SOP) เอกสารแนวทางการบริการ หรือฐานข้อมูลความรู้ เพื่อให้พนักงานสามารถเข้าถึงและใช้งานได้สะดวก</p>
+            </li>
+            <li>
+                <h3> Share (แบ่งปันความรู้)</h3>
+                <p>เผยแพร่และถ่ายทอดความรู้ให้พนักงานทุกระดับรับทราบอย่างทั่วถึง ผ่านการอบรม การประชุมภายใน การสื่อสารออนไลน์ หรือป้ายประชาสัมพันธ์ เพื่อให้เกิดความเข้าใจตรงกันและลดความแตกต่างในการให้บริการ</p>
+            </li>
+            <li>
+                <h3> Use (นำความรู้ไปใช้)</h3>
+                <p>พนักงานนำความรู้และมาตรฐานการบริการไปใช้ในการปฏิบัติงานจริง เพื่อให้การบริการลูกค้ามีความสม่ำเสมอและทั่วถึงมากขึ้น พร้อมติดตามผลและปรับปรุงอย่างต่อเนื่อง</p>
+            </li>
+        </ol>
+    </section>
+
+    <a href="index.html" class="back-btn">⬅ กลับหน้าแรก</a>
+</main>
+<!-- Image modal for page1 -->
+<div id="imageModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+        <button class="modal-close" aria-label="ปิด">&times;</button>
+        <img id="imageModalImg" src="" alt="">
+        <p id="imageModalCaption"></p>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>

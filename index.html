@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>กิจกรรมอบรมพนักงาน</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a class="nav-brand" href="index.html">🏠 หน้าแรก</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links">
+            <a class="nav-link" href="page1.html">การจัดการความรู้ (KM)</a>
+            <a class="nav-link" href="page2.html">ระบบ ICT</a>
+        </div>
+    </nav>
+    <h1>📌 กิจกรรมอบรมพนักงาน</h1>
+</header>
+<section class="hero">
+    <h2>ยกระดับศักยภาพพนักงาน สู่มาตรฐานมืออาชีพ</h2>
+    <p>พัฒนาทักษะการบริการ เพิ่มโอกาสความก้าวหน้า พร้อมลุ้นรับทองคำแท้!</p>
+    <a href="#posterList" class="hero-btn">ดูรายละเอียดกิจกรรม</a>
+</section>
+
+<!-- Speakers above posters -->
+<section class="speakers-section">
+    <h2>วิทยากร</h2>
+    <div class="speakers-grid">
+        <div class="speaker-card" data-name="วิทยากร พัชลดา นวลแสง" data-position="ผู้เชี่ยวชาญด้านการบริการ" data-image="images/s10.jpg">
+            <img src="images/s10.jpg" alt="วิทยากร พัชลดา นวลแสง">
+            <p class="speaker-name">วิทยากร พัชลดา นวลแสง</p>
+        </div>
+        <div class="speaker-card" data-name="วิทยากร นวลจันทร์ เกตุศรี" data-position="วิทยากรด้านการสื่อสาร" data-image="images/s20.jpg">
+            <img src="images/s20.jpg" alt="วิทยากร นวลจันทร์ เกตุศรี">
+            <p class="speaker-name">วิทยากร นวลจันทร์ เกตุศรี</p>
+        </div>
+        <div class="speaker-card" data-name="วิทยากร ชัยวัฒน์ คดบุญ" data-position="ที่ปรึกษาด้านทรัพยากรบุคคล(หลายใจ)" data-image="images/s3.jpg">
+            <img src="images/s3.jpg" alt="วิทยากร ชัยวัฒน์ คดบุญ">
+            <p class="speaker-name">วิทยากร ชัยวัฒน์ คดบุญ</p>
+            <p class="speaker-motto">น้ำตาลฆ่ามดที่เผลอตน   คำหวานฆ่าคนที่เผลอใจ</p>
+        </div>
+        <div class="speaker-card" data-name="วิทยากร ธนากร เกษสาคร" data-position="โค้ชทักษะการนำทีม" data-image="images/s4.jpg">
+            <img src="images/s4.jpg" alt="วิทยากร ธนากร เกษสาคร">
+            <p class="speaker-name">วิทยากร ธนากร เกษสาคร</p>
+        </div>
+    </div>
+</section>
+
+<section class="poster-section">
+    <div class="poster-container" id="posterList"></div>
+</section>
+
+<!-- Speaker modal -->
+<div id="speakerModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+        <button class="modal-close" aria-label="ปิด">&times;</button>
+        <img id="modalImg" src="" alt="">
+        <h3 id="modalName"></h3>
+        <p id="modalPos"></p>
+    </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>
