@@ -1,0 +1,1609 @@
+/* ============================= */
+/* ROOT COLORS */
+/* ============================= */
+:root{
+  --bg: #ffffff;
+  --surface: #f3f4f6;
+  --card: #ffffff;
+
+  --accent: #c8102e;
+  --accent-2: #ff5a4d;
+
+  --text: #111827;
+  --muted: #6b7280;
+
+  --border: rgba(0,0,0,0.06);
+  --glass: rgba(0,0,0,0.04);
+  --shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* ============================= */
+/* DARK MODE */
+/* ============================= */
+
+
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+*{box-sizing:border-box}
+html,body{height:100%}
+
+body{
+  font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;
+  margin:0;
+  background:var(--surface);
+  color:var(--text);
+  line-height:1.6;
+}
+
+.container{
+  max-width:1100px;
+  margin:0 auto;
+  padding:1.5rem;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+.site-header{
+  background:var(--card);
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:1rem 0;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:700;
+}
+
+.logo{height:42px}
+
+.main-nav a{
+  margin-left:1rem;
+  text-decoration:none;
+  color:var(--muted);
+  font-weight:600;
+  padding:.4rem .6rem;
+  border-radius:8px;
+}
+
+.main-nav a:hover{
+  background:var(--glass);
+  color:var(--accent);
+}
+
+.nav-toggle{
+  display:none;
+  background:none;
+  border:0;
+  font-size:1.4rem;
+  color:var(--text);
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+.hero{
+  padding:3rem 0;
+  background:linear-gradient(180deg,rgba(200,16,30,0.05),transparent);
+}
+
+.hero-inner{
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:2rem;
+  align-items:center;
+}
+
+.hero-content h1{
+  margin:0 0 .5rem;
+  font-size:2.2rem;
+}
+
+.hero-content p{
+  margin:0;
+  color:var(--muted);
+}
+
+/* ============================= */
+/* CARD */
+/* ============================= */
+.profile-card,
+.partner-card,
+.offer-form,
+.feature-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  padding:1.2rem;
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+.btn-primary{
+  display:inline-block;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#fff;
+  border:0;
+  padding:.75rem 1rem;
+  border-radius:12px;
+  font-weight:700;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.btn-primary:hover{
+  transform:translateY(-3px);
+}
+
+/* ============================= */
+/* INPUTS */
+/* ============================= */
+input,textarea{
+  width:100%;
+  padding:.75rem;
+  border-radius:10px;
+  border:1px solid var(--border);
+  background:var(--card);
+  color:var(--text);
+}
+
+input::placeholder,
+textarea::placeholder{
+  color:var(--muted);
+}
+
+/* ============================= */
+/* PARTNER PROFILE */
+/* ============================= */
+.partner-profile{
+  display:grid;
+  grid-template-columns:1fr 320px;
+  gap:2rem;
+  margin:1.5rem 0;
+}
+
+.contact-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.contact-list li{
+  padding:.3rem 0;
+  color:var(--muted);
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+.site-footer{
+  padding:1.5rem 0;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid var(--border);
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width:960px){
+  .hero-inner{
+    grid-template-columns:1fr;
+  }
+
+  .partner-profile{
+    grid-template-columns:1fr;
+  }
+
+  .nav-toggle{
+    display:block;
+  }
+
+  .main-nav{
+    display:none;
+  }
+
+  .main-nav.open{
+    display:block;
+    position:absolute;
+    top:70px;
+    right:1rem;
+    background:var(--card);
+    padding:1rem;
+    border-radius:12px;
+    box-shadow:var(--shadow);
+  }
+}
+
+@media (max-width:520px){
+  .hero-content h1{
+    font-size:1.5rem;
+  }
+
+  .logo{
+    height:34px;
+  }
+}
+/* ===== THEME COLOR BANG EX ===== */
+:root {
+  --primary: #c8161d;      /* แดงหลัก */
+  --primary-dark: #a10f15;
+  --light-bg: #f4f6fa;
+  --dark-text: #1e1e1e;
+  --card-bg: #ffffff;
+}
+
+/* พื้นหลังเว็บ */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+  margin: 0;
+}
+
+/* Header */
+.site-header {
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.brand span {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+}
+
+.hero p {
+  opacity: 0.95;
+  margin-top: 1rem;
+}
+
+/* SECTION */
+.details {
+  padding: 60px 20px;
+}
+
+/* สลับพื้นหลังแต่ละ section */
+.details:nth-child(even) {
+  background: white;
+}
+
+.details:nth-child(odd) {
+  background: #eef1f7;
+}
+
+/* CARD */
+.profile-card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+/* หัวข้อ */
+h2 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--primary);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+/* ===== System Image Gallery ===== */
+.system-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.system-gallery img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.system-gallery img:hover {
+  transform: scale(1.05);
+}
+/* ===== 2x2 Grid Layout ===== */
+.system-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.system-gallery img {
+  width: 100%;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.system-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* รูปที่ 5 ให้อยู่กลาง */
+.center-img {
+  grid-column: span 2;
+  width: 60%;
+  margin: 0 auto;
+}
+
+/* ===== Lightbox ===== */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.hero-btn {
+  background: linear-gradient(135deg, #e60000, #ff4d4d);
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.hero-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  background: linear-gradient(135deg, #cc0000, #ff1a1a);
+}
+/* ===== FIX ตกขอบทั้งเว็บ ===== */
+
+.container--narrow {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.details {
+  padding: 70px 20px;
+}
+
+.profile-card {
+  width: 100%;
+}
+
+/* กันตารางล้นมือถือ */
+table {
+  width: 100%;
+}
+
+@media (max-width:768px){
+  table {
+    font-size: 14px;
+  }
+}
+/* ===== PARTNERS GRID ===== */
+./* ===== PARTNERS GRID 2x2 ===== */
+/* ===== PARTNERS GRID 2x2 (บน2 ล่าง2 ชัดๆ) ===== */
+.partners .partners-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* บน 2 ล่าง 2 */
+  gap: 40px;
+  margin-top: 40px;
+}
+
+
+/* มือถือเหลือ 1 ช่อง */
+@media (max-width:768px){
+  .partners .partners-grid{
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== PARTNER CARD ===== */
+.partner-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+}
+
+.partner-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===== LOGO BOX ===== */
+.partner-logo {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.partner-logo img {
+  max-height: 110px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* ===== สีตัวอักษร ===== */
+.partner-card h3 {
+  color: #c8161d;   /* แดงแบรนด์ */
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.partner-card p {
+  color: #555;      /* เทาเข้ม อ่านง่าย */
+  font-size: 0.95rem;
+}
+
+/* ลิงก์ไม่ให้มีเส้น */
+.partner-link {
+  text-decoration: none;
+  color: inherit;
+}
+.partners .partner-card{
+  min-height: 260px;
+  padding: 35px 20px;
+}
+
+/* ===== สีตัวอักษร ===== */
+.partners .partner-card h3{
+  color: var(--primary);
+}
+
+.partners .partner-card p{
+  color: #555;
+}
+/* ===== FIX เฉพาะ Partners 2x2 ไม่กระทบหน้าอื่น ===== */
+.partners .partners-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* มือถือเหลือ 1 ช่อง */
+@media (max-width:768px){
+  .partners .partners-grid{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* กรอบสี่เหลี่ยม */
+.partners .partner-card{
+  border-radius: 16px;
+  min-height: 260px;
+}
+/* ===================================================== */
+/* SMARTCHAIN FOOD THEME (เฉพาะหน้านี้ ไม่กระทบหน้าอื่น) */
+/* ===================================================== */
+
+/* สีจากโลโก้ */
+.company-source {
+  --scf-yellow: #f4c430;
+  --scf-blue: #4fc3c8;
+  --scf-red: #e53935;
+  --scf-dark: #111111;
+}
+
+/* HERO ใหม่ */
+.company-source .hero{
+  background: linear-gradient(135deg, var(--scf-yellow), var(--scf-blue));
+  color: white;
+}
+
+/* ปุ่มเมนู */
+.company-source .hero-btn{
+  background: var(--scf-dark);
+  color: white;
+  border: none;
+}
+
+.company-source .hero-btn:hover{
+  background: var(--scf-yellow);
+  color: black;
+}
+
+/* หัวข้อ */
+.company-source h2{
+  color: var(--scf-yellow);
+}
+
+.company-source h3{
+  color: var(--scf-blue);
+}
+
+/* การ์ด */
+.company-source .profile-card{
+  border: 2px solid rgba(0,0,0,0.04);
+}
+
+/* Footer */
+.company-source .site-footer{
+  background: var(--scf-dark);
+  color: white;
+}
+/* ===== SMARTCHAIN LIGHTBOX ===== */
+.company-source .lightbox{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.company-source .lightbox img{
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+  animation: zoomIn .25s ease;
+}
+
+@keyframes zoomIn{
+  from{ transform: scale(.8); opacity:0; }
+  to{ transform: scale(1); opacity:1; }
+}
+/* =========================
+   THEME : COMPANY SCF (YELLOW)
+========================= */
+
+body.company-source {
+  --bg: #fffdf5;
+  --surface: #fff9e6;
+  --card: #ffffff;
+
+  --accent: #f4b400;
+  --accent-2: #ffcc00;
+
+  --text: #1f2937;
+  --muted: #6b7280;
+
+  --border: rgba(0,0,0,0.08);
+  --shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HEADER */
+.company-source .site-header {
+  background: linear-gradient(90deg, #f4b400, #ffcc00);
+  box-shadow: var(--shadow);
+}
+
+.company-source .brand span {
+  color: #111;
+  font-weight: 600;
+}
+
+.company-source .main-nav a {
+  color: #111;
+  font-weight: 500;
+  transition: .2s ease;
+}
+
+.company-source .main-nav a:hover {
+  color: #000;
+  opacity: .7;
+}
+
+/* HERO */
+.company-source .hero {
+  background: linear-gradient(135deg, #fff7d6, #fff1b8);
+  padding: 4rem 0;
+}
+
+.company-source .hero h1 {
+  color: #b77900;
+  font-weight: 700;
+}
+
+.company-source .hero p {
+  color: #444;
+}
+
+/* ปุ่มเมนู */
+.company-source .hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0 3rem;
+}
+
+.company-source .hero-btn {
+  background: linear-gradient(135deg, #f4b400, #ffcc00);
+  color: #111;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: .25s ease;
+}
+
+.company-source .hero-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* SECTION */
+.company-source .details {
+  padding: 4rem 0;
+  background: var(--surface);
+}
+
+/* CARD */
+.company-source .profile-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+/* TABLE */
+.company-source table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.company-source thead tr {
+  background: #f4b400 !important;
+  color: #111 !important;
+}
+
+.company-source tbody tr:nth-child(even) {
+  background: #fff8dc;
+}
+
+/* ระบบรูปภาพ */
+.company-source .system-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.company-source .system-gallery img {
+  width: 100%;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: .25s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.company-source .system-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+.company-source .site-footer {
+  background: #f4b400;
+  color: #111;
+  padding: 1.2rem 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* LIGHTBOX */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 16px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+/* =========================
+   THEME : INDEX PAGE (RED)
+========================= */
+
+body.index-page {
+  --bg: #fff6f7;
+  --surface: #ffffff;
+  --card: #ffffff;
+
+  --accent: #c8102e;
+  --accent-2: #ff3b4d;
+
+  --text: #1f2937;
+  --muted: #6b7280;
+
+  --border: rgba(0,0,0,0.08);
+  --shadow: 0 12px 30px rgba(0,0,0,0.08);
+
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HEADER */
+.index-page .site-header {
+  background: linear-gradient(90deg, #c8102e, #ff3b4d);
+  box-shadow: var(--shadow);
+}
+
+.index-page .brand span {
+  color: #fff;
+  font-weight: 600;
+}
+
+.index-page .main-nav a {
+  color: #fff;
+  font-weight: 500;
+  transition: .25s ease;
+}
+
+.index-page .main-nav a:hover {
+  opacity: .75;
+}
+
+/* HERO */
+.index-page .hero {
+  background: linear-gradient(135deg, #ffe3e6, #fff6f7);
+  padding: 5rem 0;
+}
+
+.index-page .hero h1 {
+  color: #b11226;
+  font-weight: 700;
+}
+
+.index-page .hero p {
+  color: #444;
+  max-width: 600px;
+}
+
+/* HERO BUTTONS */
+.index-page .hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.index-page .btn-primary {
+  background: linear-gradient(135deg, #c8102e, #ff3b4d);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: .25s ease;
+  box-shadow: 0 8px 20px rgba(200,16,46,0.25);
+}
+
+.index-page .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(200,16,46,0.35);
+}
+
+.index-page .btn-outline {
+  border: 2px solid #c8102e;
+  color: #c8102e;
+  padding: 12px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .25s ease;
+}
+
+.index-page .btn-outline:hover {
+  background: #c8102e;
+  color: #fff;
+}
+
+/* FEATURES */
+.index-page .features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.index-page .feature-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  transition: .25s ease;
+}
+
+.index-page .feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.index-page .feature-card .icon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+/* FORM */
+.index-page .offer-form {
+  background: var(--card);
+  border-radius: 24px;
+  padding: 2.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.index-page .offer-form h2 {
+  color: #b11226;
+  margin-bottom: 1.5rem;
+}
+
+.index-page .offer-form input,
+.index-page .offer-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+.index-page .offer-form input:focus,
+.index-page .offer-form textarea:focus {
+  outline: none;
+  border-color: #c8102e;
+}
+
+/* PROPOSAL */
+.index-page .proposal {
+  padding: 5rem 0;
+}
+
+.index-page .proposal-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  flex: 1;
+}
+
+.index-page .proposal-inner {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+/* TESTIMONIAL */
+.index-page .testimonial-section {
+  background: linear-gradient(135deg, #c8102e, #ff3b4d);
+  padding: 4rem 0;
+  color: #fff;
+  text-align: center;
+}
+
+.index-page .testimonial-card {
+  max-width: 600px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+/* FOOTER */
+.index-page .site-footer {
+  background: #111;
+  color: #fff;
+  padding: 1.2rem 0;
+  text-align: center;
+}
+/* =========================
+   COMPANY FOOD — GREEN THEME
+========================= */
+
+body.company-food {
+  --bg: #f4faf6;
+  --surface: #e8f5ec;
+  --card: #ffffff;
+
+  --accent: #1f8f4e;      /* เขียวหลัก */
+  --accent-2: #34c37a;    /* เขียวสว่าง */
+  --accent-soft: #dff6e8; /* เขียวอ่อน */
+
+  --text: #1c2b22;
+  --muted: #5f6f66;
+
+  --border: rgba(0,0,0,0.06);
+  --shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+
+/* พื้นหลัง */
+body.company-food {
+  background: var(--bg);
+  color: var(--text);
+}
+
+
+/* ปุ่มเมนูใต้ hero */
+body.company-food .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin: 40px auto;
+}
+
+body.company-food .hero-btn {
+  padding: 12px 22px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+  border: 2px solid transparent;
+}
+
+body.company-food .hero-btn:hover {
+  background: var(--accent);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+
+/* การ์ด */
+body.company-food .profile-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+
+/* หัวข้อ */
+body.company-food h2 {
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+body.company-food h3 {
+  color: var(--accent);
+  margin-top: 20px;
+}
+
+
+/* ปุ่มหลัก */
+body.company-food .btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 26px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ===============================
+   GREEN THEME - company-food ONLY
+================================= */
+
+body.company-food{
+  --accent: #1f8f4e !important;
+  --accent-2: #22c55e !important;
+  --bg: #f4faf6 !important;
+  --surface: #e8f5ec !important;
+  --card: #ffffff !important;
+  --text: #1c2b22 !important;
+}
+
+/* บังคับทุกจุดที่เคยเป็นแดง */
+body.company-food h1,
+body.company-food h2,
+body.company-food h3,
+body.company-food .main-nav a:hover,
+body.company-food .brand span{
+  color: var(--accent) !important;
+}
+
+body.company-food .hero-btn{
+  background: linear-gradient(135deg,var(--accent),var(--accent-2)) !important;
+  color:#fff !important;
+  border:none !important;
+}
+
+body.company-food .hero-btn:hover{
+  opacity:0.9;
+}
+
+body.company-food .btn-primary{
+  background: var(--accent) !important;
+  border:none !important;
+}
+
+body.company-food .profile-card{
+  border-color: rgba(31,143,78,0.15) !important;
+}
+
+body.company-food a{
+  color: var(--accent) !important;
+}
+/* =========================
+   FORCE GREEN HERO ONLY
+========================= */
+
+body.company-food .hero{
+  background: linear-gradient(135deg,#1f8f4e,#22c55e) !important;
+  color:#ffffff !important;
+}
+
+body.company-food .hero h1{
+  color:#ffffff !important;
+}
+
+body.company-food .hero p{
+  color:#e6fff1 !important;
+}
+
+/* ถ้าฟุตเตอร์ยังแดง */
+body.company-food .site-footer{
+  background:#14532d !important;
+  color:#ffffff !important;
+}
+
+/* กันกรณีมี bg แดงที่ body */
+body.company-food{
+  background:#f4faf6 !important;
+}
+<>
+:root{
+  --primary:#b91c1c;
+  --primary-soft:#fee2e2;
+  --dark:#1f2937;
+  --gray:#6b7280;
+  --bg:#f8fafc;
+}
+
+body{
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+/* SECTION */
+.proposal-section{
+  padding: 90px 0;
+}
+
+/* TITLE */
+.proposal-title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.proposal-title h1{
+  font-size:38px;
+  font-weight:700;
+  margin-bottom:12px;
+}
+
+.proposal-title p{
+  color:var(--gray);
+  font-size:18px;
+}
+
+/* SUMMARY GRID */
+.budget-summary{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+  margin-bottom:60px;
+}
+
+.summary-box{
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 15px 35px rgba(0,0,0,0.06);
+  transition:0.3s;
+}
+
+.summary-box:hover{
+  transform:translateY(-6px);
+}
+
+.summary-box p{
+  color:var(--gray);
+  margin-bottom:8px;
+}
+
+.summary-box h3{
+  font-size:30px;
+  color:var(--primary);
+}
+
+/* MENU CARDS */
+.menu-card{
+  background:white;
+  padding:35px;
+  border-radius:20px;
+  margin-bottom:35px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.06);
+  transition:0.3s;
+  border-left:6px solid var(--primary);
+}
+
+.menu-card:hover{
+  transform:translateY(-6px);
+}
+
+.menu-card h2{
+  margin-bottom:18px;
+  font-size:22px;
+}
+
+.menu-card ul{
+  padding-left:20px;
+  line-height:1.9;
+  color:var(--gray);
+}
+
+/* HIGHLIGHT */
+.highlight-box{
+  background:linear-gradient(135deg,var(--primary),#7f1d1d);
+  color:white;
+  padding:45px;
+  border-radius:24px;
+  text-align:center;
+  font-size:19px;
+  font-weight:500;
+  margin-top:60px;
+  box-shadow:0 25px 50px rgba(185,28,28,0.25);
+}
+
+/* PROFIT SECTION */
+.profit-summary{
+  padding:90px 0;
+  background:white;
+}
+
+.profit-summary h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:30px;
+}
+
+.profile-card{
+  background:var(--primary-soft);
+  padding:45px;
+  border-radius:24px;
+  max-width:750px;
+  margin:0 auto;
+  box-shadow:0 20px 40px rgba(0,0,0,0.06);
+}
+
+.profile-card hr{
+  border:none;
+  border-top:1px solid #e5e7eb;
+}
+
+.profile-card span{
+  color:var(--primary);
+  font-weight:700;
+}
+/* ===============================
+   GLOBAL SECTION STYLE
+================================= */
+
+.details {
+  padding: 80px 0;
+  background: #f6f7fb;
+}
+
+.details h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.profile-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===============================
+   HERO BUTTONS
+================================= */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px auto 60px;
+}
+
+.hero-btn {
+  padding: 12px 24px;
+  background: #111827;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #c8102e;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   TABLE STYLE
+================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+table th {
+  background: #111827;
+  color: white;
+  padding: 14px;
+  font-weight: 600;
+}
+
+table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+table tr:hover {
+  background: #f1f5f9;
+}
+
+/* ===============================
+   LIST STYLE
+================================= */
+
+.details ul {
+  line-height: 1.9;
+  padding-left: 20px;
+}
+
+.details li {
+  margin-bottom: 6px;
+}
+
+/* ===============================
+   SYSTEM GALLERY
+================================= */
+
+.system-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.system-gallery img {
+  width: 100%;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.system-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   LIGHTBOX
+================================= */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.lightbox img {
+  max-width: 90%;
+  max-height: 85%;
+  border-radius: 20px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+/* ===============================
+   PROMOTION SECTION
+================================= */
+
+#promotion h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#promotion ul li strong {
+  color: #c8102e;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+
+.site-footer {
+  background: #111827;
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  margin-top: 80px;
+}
+/* ============================
+   RED THEME UPGRADE
+============================ */
+
+:root{
+  --accent: #c8102e;
+  --accent-dark: #9e0d23;
+  --bg-soft: #fdf2f4;
+}
+
+/* ============================
+   SECTION SPACING FIX
+============================ */
+
+.details {
+  padding: 100px 0;
+  background: var(--bg-soft);
+}
+
+.container--narrow,
+.details .container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 40px; /* เพิ่มระยะขอบซ้ายขวา */
+}
+
+/* ============================
+   CARD IMPROVEMENT
+============================ */
+
+.profile-card {
+  padding: 50px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 20px 50px rgba(200,16,46,0.08);
+}
+
+/* ============================
+   HEADINGS RED STYLE
+============================ */
+
+.details h2 {
+  color: var(--accent);
+  font-size: 34px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.details h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: var(--accent);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+
+/* ============================
+   TABLE RED STYLE
+============================ */
+
+table th {
+  background: var(--accent);
+}
+
+table tr:hover {
+  background: #fff1f2;
+}
+
+/* ============================
+   HERO BUTTON RED
+============================ */
+
+.hero-btn {
+  background: var(--accent);
+}
+
+.hero-btn:hover {
+  background: var(--accent-dark);
+}
+
+/* ============================
+   PROMOTION SECTION
+============================ */
+
+#promotion h3 {
+  color: var(--accent);
+}
+
+#promotion ul li strong {
+  color: var(--accent-dark);
+}
+
+/* ============================
+   FOOTER RED THEME
+============================ */
+
+.site-footer {
+  background: var(--accent);
+}
+/* ===== Center Layout Fix ===== */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.container--narrow {
+  max-width: 1000px;
+}
+
+.details {
+  padding: 100px 0;
+  background: #fff5f6;
+}
+
+/* Card ให้ดูโปรขึ้น */
+.profile-card {
+  background: #ffffff;
+  padding: 60px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(200,0,0,0.08);
+}
+
+/* ตารางไม่ติดขอบ */
+table {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+table th {
+  background: #c8102e;
+  color: white;
+}
+
+table td, table th {
+  padding: 14px;
+}
+
+/* ทำให้ hr ดูสะอาดขึ้น */
+hr {
+  border: none;
+  height: 1px;
+  background: #eee;
+}
+.site-header{
+  background: linear-gradient(90deg,#c40000,#ff1e1e);
+  padding: 15px 0;
+}
+
+.brand span{
+  color:white;
+  font-weight:600;
+  font-size:20px;
+}
+
+.main-nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:30px;
+  font-weight:500;
+}
+
+.main-nav a:hover{
+  opacity:.8;
+}

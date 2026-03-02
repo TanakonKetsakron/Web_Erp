@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>โครงงานเสนอการขาย (กรณีศึกษา)</title>
+  <meta name="theme-color" content="#f6f7fb">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600,700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/logo1.svg" class="logo" alt="โลโก้"><span>บริษัทของเรา</span></a>
+      <nav class="main-nav" id="mainNav"><a href="index.html">เสนอขาย</a><a href="partners.html">พันธมิตร</a><a href="resources.html">ทรัพยากร</a></nav>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู">☰</button>
+      <button class="theme-toggle" id="themeToggle" aria-label="สลับธีม">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="12" cy="12" r="5" fill="currentColor" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>โครงงานเสนอการขาย (ตัวอย่างกรณีศึกษา)</h1>
+      <p>เทมเพลตนี้ออกแบบสำหรับการมอบหมายโดยครู เพื่อให้ผู้เรียนวิเคราะห์และนำเสนอข้อเสนอขายตามเงื่อนไขที่กำหนด</p>
+
+      <form id="proposalForm">
+        <div class="profile-card">
+          <h3>ข้อมูลโครงงาน</h3>
+          <label>ชื่อโครงงาน<input type="text" name="title" required></label>
+          <label>ผู้รับมอบหมาย<input type="text" name="client" required></label>
+          <label>งบประมาณ (บาท)<input type="number" name="budget" id="projBudget" value="50000"></label>
+          <label>จำนวนผู้ร่วมงาน<input type="number" name="participants" id="projPeople" value="200"></label>
+          <label>วัตถุประสงค์<textarea name="objective"></textarea></label>
+        </div>
+
+        <div class="profile-card">
+          <h3>แผนการปฏิบัติ (คร่าวๆ)</h3>
+          <label>กิจกรรมหลัก<textarea name="activities"></textarea></label>
+          <label>ระยะเวลา (วัน)<input type="number" name="duration"></label>
+          <label>ผลลัพธ์ที่คาดหวัง<textarea name="expected"></textarea></label>
+        </div>
+
+        <div class="profile-card">
+          <h3>PDCA — การวางแผนควบคุม</h3>
+          <label>Plan<textarea name="plan"></textarea></label>
+          <label>Do<textarea name="do"></textarea></label>
+          <label>Check<textarea name="check"></textarea></label>
+          <label>Act<textarea name="act"></textarea></label>
+        </div>
+
+        <p><button id="proposalSubmit" class="btn-primary" type="submit">บันทึกโครงงาน (ตัวอย่าง)</button></p>
+        <p id="proposalStatus" aria-live="polite"></p>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a href="resources.html">กลับไปที่ทรัพยากร</a></div></footer>
+
+  <script src="js/script.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      const form = document.getElementById('proposalForm');
+      const status = document.getElementById('proposalStatus');
+      if(form){
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          status.textContent = 'บันทึกโครงงานสำเร็จ (ตัวอย่าง)';
+          status.style.color = 'green';
+          form.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

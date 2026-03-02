@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>หน้าแรก | BANG Ex</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    body{
+      margin:0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg,#7a0000,#b30000);
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+
+    .home-wrapper{
+      text-align:center;
+      max-width:1000px;
+      padding:40px;
+    }
+
+    .home-wrapper h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    .home-wrapper p{
+      opacity:.9;
+      margin-bottom:40px;
+    }
+
+    .partner-logos{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+      gap:30px;
+      margin-bottom:50px;
+    }
+
+    .logo-box{
+      background:white;
+      padding:20px;
+      border-radius:16px;
+      box-shadow:0 10px 30px rgba(0,0,0,.2);
+      transition:.3s;
+    }
+
+    .logo-box:hover{
+      transform:translateY(-8px);
+    }
+
+    .logo-box img{
+      max-width:100%;
+      height:80px;
+      object-fit:contain;
+    }
+
+    .enter-btn{
+      display:inline-block;
+      padding:14px 40px;
+      font-size:18px;
+      font-weight:600;
+      background:white;
+      color:#7a0000;
+      border-radius:50px;
+      text-decoration:none;
+      transition:.3s;
+    }
+
+    .enter-btn:hover{
+      background:#ffdddd;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="home-wrapper">
+
+    <h1>Welcome to the World of Food Distribution and Processing.</h1>
+    <p>พันธมิตรหลักของเรา</p>
+
+    <div class="partner-logos">
+      <div class="logo-box">
+        <img src="assets/logo1.jpg" alt="Partner 1">
+      </div>
+      <div class="logo-box">
+        <img src="assets/logo2.png" alt="Partner 2">
+      </div>
+      <div class="logo-box">
+        <img src="assets/logo3.jpg" alt="Partner 3">
+      </div>
+      <div class="logo-box">
+        <img src="assets/logo4.png" alt="Partner 4">
+      </div>
+    </div>
+
+    <a href="partners.html" class="enter-btn">
+      เข้าสู่หน้าพันธมิตร →
+    </a>
+
+  </div>
+
+</body>
+</html>
